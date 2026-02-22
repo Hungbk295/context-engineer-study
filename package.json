@@ -1,0 +1,10 @@
+{
+  "name": "context-engineering-study",
+  "version": "1.0.0",
+  "description": "Obsidian vault for studying Agent Skills for Context Engineering",
+  "private": true,
+  "scripts": {
+    "vault:stats": ".scripts/vault-stats.sh"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Context Engineering Study",
+  "description": "Obsidian vault for studying 13 Agent Skills for Context Engineering",
+  "version": "1.0.0",
+  "settings": {
+    "default_mode": "thinking",
+    "auto_save": true,
+    "context_awareness": true
+  },
+  "commands": {
+    "study-session": {
+      "description": "Guided deep study with Feynman technique",
+      "file": "commands/study-session.md"
+    },
+    "review": {
+      "description": "Spaced repetition review of studied skills",
+      "file": "commands/review.md"
+    },
+    "daily-review": {
+      "description": "Learning progress summary and planning",
+      "file": "commands/daily-review.md"
+    },
+    "thinking-partner": {
+      "description": "Collaborative thinking and exploration",
+      "file": "commands/thinking-partner.md"
+    },
+    "inbox-processor": {
+      "description": "Organize inbox items using PARA method",
+      "file": "commands/inbox-processor.md"
+    },
+    "research-assistant": {
+      "description": "Deep research and synthesis",
+      "file": "commands/research-assistant.md"
+    },
+    "weekly-synthesis": {
+      "description": "Weekly pattern recognition and synthesis",
+      "file": "commands/weekly-synthesis.md"
+    }
+  },
+  "shortcuts": {
+    "ss": "study-session",
+    "rv": "review",
+    "dr": "daily-review",
+    "tp": "thinking-partner",
+    "ip": "inbox-processor",
+    "ra": "research-assistant",
+    "ws": "weekly-synthesis"
+  },
+  "preferences": {
+    "primary_folders": ["00_Inbox", "01_Projects", "02_Areas", "03_Resources"],
+    "template_folder": "06_Metadata/Templates",
+    "archive_after_days": 30,
+    "default_note_location": "00_Inbox"
+  }
+}
