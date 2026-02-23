@@ -35,21 +35,21 @@ Tier 4: Methodology (requires all above)
 
 ## Progress Tracker
 
-| # | Skill | Tier | Status | Confidence | Last Reviewed | Study Notes |
-|---|-------|------|--------|------------|---------------|-------------|
-| 1 | [[Context Fundamentals]] | Foundation | `unread` | - | - | |
-| 2 | [[Context Degradation]] | Foundation | `unread` | - | - | |
-| 3 | [[Multi-Agent Patterns]] | Architecture | `unread` | - | - | |
-| 4 | [[Memory Systems]] | Architecture | `unread` | - | - | |
-| 5 | [[Tool Design]] | Architecture | `unread` | - | - | |
-| 6 | [[Filesystem Context]] | Architecture | `unread` | - | - | |
-| 7 | [[Hosted Agents]] | Architecture | `unread` | - | - | |
-| 8 | [[Context Compression]] | Operations | `unread` | - | - | |
-| 9 | [[Context Optimization]] | Operations | `unread` | - | - | |
-| 10 | [[Evaluation]] | Operations | `unread` | - | - | |
-| 11 | [[Advanced Evaluation]] | Operations | `unread` | - | - | |
-| 12 | [[Project Development]] | Methodology | `unread` | - | - | |
-| 13 | [[BDI Mental States]] | Methodology | `unread` | - | - | |
+| #   | Skill                    | Tier         | Status     | Confidence | Last Reviewed | Study Notes                                                                  |
+| --- | ------------------------ | ------------ | ---------- | ---------- | ------------- | ---------------------------------------------------------------------------- |
+| 1   | [[Context Fundamentals]] | Foundation   | `reviewed` | 4          | 2026-02-23    | [[02_Areas/Study-Practice/2026-02-23-study-context-fundamentals|study note]] |
+| 2   | [[Context Degradation]]  | Foundation   | `reviewed` | 5          | 2026-02-23    | [[02_Areas/Study-Practice/2026-02-23-study-context-degradation\|study note]] |
+| 3   | [[Multi-Agent Patterns]] | Architecture | `unread`   | -          | -             |                                                                              |
+| 4   | [[Memory Systems]]       | Architecture | `unread`   | -          | -             |                                                                              |
+| 5   | [[Tool Design]]          | Architecture | `unread`   | -          | -             |                                                                              |
+| 6   | [[Filesystem Context]]   | Architecture | `unread`   | -          | -             |                                                                              |
+| 7   | [[Hosted Agents]]        | Architecture | `unread`   | -          | -             |                                                                              |
+| 8   | [[Context Compression]]  | Operations   | `unread`   | -          | -             |                                                                              |
+| 9   | [[Context Optimization]] | Operations   | `unread`   | -          | -             |                                                                              |
+| 10  | [[Evaluation]]           | Operations   | `unread`   | -          | -             |                                                                              |
+| 11  | [[Advanced Evaluation]]  | Operations   | `unread`   | -          | -             |                                                                              |
+| 12  | [[Project Development]]  | Methodology  | `unread`   | -          | -             |                                                                              |
+| 13  | [[BDI Mental States]]    | Methodology  | `unread`   | -          | -             |                                                                              |
 
 ### Status Legend
 

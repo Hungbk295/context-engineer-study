@@ -32,3 +32,8 @@ pnpm-lock.yaml
 
 # Never commit real API keys
 *_API_KEY
+
+# Obsidian
+.obsidian/
+# Claude Code - session data only
+.claude/sessions/

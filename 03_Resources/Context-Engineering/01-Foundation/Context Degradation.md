@@ -2,7 +2,7 @@
 type: resource
 tier: 01-foundation
 skill: context-degradation
-status: unread
+status: reviewed
 tags: [context-engineering, context-degradation]
 ---
 

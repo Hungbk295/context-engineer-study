@@ -2,7 +2,7 @@
 type: resource
 tier: 01-foundation
 skill: context-fundamentals
-status: unread
+status: reviewed
 tags: [context-engineering, context-fundamentals]
 ---
 
