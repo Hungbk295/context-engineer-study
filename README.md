@@ -17,3 +17,4 @@ Based on [Claudesidian](https://github.com/heyitsnoah/claudesidian) with custom 
 36 curated files from [Agent-Skills-for-Context-Engineering](https://github.com/IjzerenHansen/Agent-Skills-for-Context-Engineering), organized into 7 tiers in `03_Resources/Context-Engineering/`.
 
 See `CLAUDE.md` for full documentation.
+# context-engineer-study
